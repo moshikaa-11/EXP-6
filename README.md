@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Moshikaa Suresh| **Reg. No.:** |26000027 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |02/12/2026 | **Batch / Section:** | |
 
 ---
 
