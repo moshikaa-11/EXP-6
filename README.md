@@ -46,8 +46,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 4. Always start each set of readings from the null position.
 
 ## CIRCUIT DIAGRAM
+<img width="868" height="1160" alt="circuit" src="https://github.com/user-attachments/assets/2fa8a763-645e-4c2b-b447-cc41fa1f6987" />
 
-*[ Insert the LVDT construction / circuit diagram here ]*
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -57,7 +57,10 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+<img width="405" height="702" alt="experiment 6" src="https://github.com/user-attachments/assets/8bac1ebb-532e-40c2-a2ad-f21056a58f72" />
+<img width="1207" height="450" alt="6" src="https://github.com/user-attachments/assets/7c8f5027-2260-4e99-83a7-00ce6c01b8c5" />
+<img width="1222" height="480" alt="ex 6" src="https://github.com/user-attachments/assets/b9d5c55f-56be-4c16-8d21-e71f9c5bdd72" />
+
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
@@ -75,7 +78,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
+| 1 | 1 |17v |
 | 2 | | |
 | 3 | | |
 | 4 | | |
@@ -111,7 +114,12 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### Displacement vs output voltage (positive and negative directions)
 
-*[ Paste / draw the displacement vs output voltage graph here ]*
+positive direction:
+<img width="1160" height="868" alt="WhatsApp Image 2026-12-02 at 1 44 35 PM" src="https://github.com/user-attachments/assets/1aa6505b-3e26-4123-8be8-627a0c4f7b16" />
+
+negative direction:
+<img width="1160" height="868" alt="WhatsApp Image 2026-12-02 at 1 44 23 PM" src="https://github.com/user-attachments/assets/e3466b70-57d7-462b-bca2-47508e912bb5" />
+
 
 **Figure 4:** LVDT characteristics
 
