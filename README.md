@@ -65,44 +65,38 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
+<img width="393" height="692" alt="negative" src="https://github.com/user-attachments/assets/21f1c3cf-9943-4b33-b8a5-3a3f8c83b27c" />
+<img width="1197" height="432" alt="-ve" src="https://github.com/user-attachments/assets/04e3611a-9c3d-4c63-a138-163317e397b3" />
+<img width="1208" height="445" alt="-ve amplitude" src="https://github.com/user-attachments/assets/9d161c68-9362-480b-b500-e1e1dc95de40" />
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+**Input voltage Vin = 10 V      Frequency f = 1000 Hz      Null voltage = 0 V**
 
 ### A. Positive displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
 | 1 | 1 |17v |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 2 |2 |34v |
+| 3 |3 |51v |
+| 4 |4 |68v |
+| 5 |5 |85v |
+| 6 |6 |102v |
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 |-1 |17v |
+| 2 |-2 |34v |
+| 3 |-3 |51v |
+| 4 |-4 |68v |
+| 5 |-5 |85v |
+| 6 |-6 |102v |
 
 ## FORMULA
 
